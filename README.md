@@ -8,8 +8,8 @@ Based in Mysuru, India · open to remote data analyst, business analyst and Pyth
 
 ### Experience
 - **Analyst Intern, HerKey** (Apr–Jun 2026): user-interaction analytics for Simpkey, HerKey's AI job-search assistant; data pipelines for an LLM-based job platform for women.
-- **Full Stack Engineer Intern, GetSkilled** (Jun–Nov 2025)
-- **Research Intern, CSIR Fourth Paradigm Institute (SPARK)** (Jul–Oct 2025): LiDAR and camera sensor data for object measurement.
+- **Data Analyst Intern, GetSkilled** (Jun–Nov 2025): internal analytics tooling end to end: Python/SQL ETL with validation, PostgreSQL models, FastAPI KPI endpoints and a React/Next.js operations dashboard.
+- **Research Intern, CSIR Fourth Paradigm Institute (SPARK)** (Jul–Oct 2025): LiDAR and camera sensor data for object measurement, and a digital Visitor Pass and Gate Pass system.
 - **Machine Learning with Python Intern, GenZ EducateWing** (May–Sep 2025)
 
 ### Featured projects
@@ -22,11 +22,11 @@ Based in Mysuru, India · open to remote data analyst, business analyst and Pyth
 
 ### Tools I use
 - **Data:** Python · pandas · NumPy · SQL · scikit-learn · XGBoost / LightGBM / CatBoost · Matplotlib / Seaborn · GeoPandas · Jupyter
-- **Web:** Django · Django REST Framework · FastAPI · Flask · React · Tailwind CSS
-- **Other:** Git · Docker · MongoDB · SQLite · Redis
+- **Web:** Django · Django REST Framework · FastAPI · Flask · React · Next.js · TypeScript · Tailwind CSS
+- **Other:** Git · Docker · PostgreSQL · MongoDB · SQLite · Redis
 
 ### Learning and recognition
-- Paper: "Multimodal AI for Early Disease Detection", IRJMETS
+- Paper: ["Multimodal AI for Early Disease Detection"](https://doi.org/10.56726/IRJMETS88035), IRJMETS, Vol. 7, Issue 12, Dec 2025
 - Certificates:
   - Business Metrics for Data-Driven Companies (Duke)
   - Introduction to Financial Engineering and Risk Management (Columbia)
